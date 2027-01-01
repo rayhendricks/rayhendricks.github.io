@@ -1,0 +1,44 @@
+title: Ray Hendricks
+description: Personal blog and website of Ray Hendricks.
+author: Ray Hendricks
+url: https://www.rayhendricks.com
+timezone: America/Chicago
+
+# Beautiful Jekyll, pinned to one version so theme updates can't change the site.
+remote_theme: daattali/beautiful-jekyll@7286eb8478fbd4265a6d2497c2e0f84d9a9326ba
+navbar-links:
+  About: "about"
+navbar-var-length: true
+title-on-all-pages: true
+social-network-links:
+  email: rayjhendricks@gmail.com
+  github: rayhendricks
+date_format: "%B %-d, %Y"
+excerpt_length: 50
+feed_show_excerpt: true
+paginate: 10
+
+permalink: /blog/:title/
+# Publish posts even if their date is still ahead (avoids time zone surprises).
+future: true
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-paginate
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+feed:
+  path: rss.xml
+
+# Every post and page gets its layout automatically.
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: pages }
+    values: { layout: page }
+
+exclude:
+  - README.md
