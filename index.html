@@ -1,4 +1,15 @@
 ---
-layout: home
-redirect_from: /blog/
+layout: null
+sitemap: false
 ---
+{% assign latest = site.posts.first %}{% if latest %}{% assign target = latest.url %}{% else %}{% assign target = "/blog/" %}{% endif %}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ site.title }}</title>
+  <link rel="canonical" href="{{ target | absolute_url }}">
+  <script>location.replace("{{ target }}")</script>
+  <meta http-equiv="refresh" content="0; url={{ target }}">
+</head>
+<body><a href="{{ target }}">Continue to the latest post</a></body>
+</html>

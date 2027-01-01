@@ -1,4 +1,4 @@
-# www.rayhendricks.com
+# rayhendricks.com
 
 Built by GitHub Pages with Jekyll and the Beautiful Jekyll theme. Pushing to `main` publishes.
 
@@ -15,4 +15,4 @@ description: One-line summary.
 Text in Markdown.
 ```
 
-It appears at `/blog/some-title/`. Files in `_drafts/` (no date in the name) are not published; move one to `_posts/` and add the date when it is ready. Images go in `assets/`.
+The home page opens the newest post; `/blog/` lists them all. It appears at `/blog/some-title/`. Files in `_drafts/` (no date in the name) are not published; move one to `_posts/` and add the date when it is ready. Images go in `assets/`.
